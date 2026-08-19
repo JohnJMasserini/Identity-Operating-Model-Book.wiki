@@ -31,3 +31,11 @@ Found an error? Open an [Errata Report issue](../../issues/new?template=errata_r
 ## Other pages
 
 - [Post-Publication Updates](Post-Publication-Updates) — substantive changes since publication (tool versions, vendor behavior, standards) that aren't errors in the text, just the field moving on.
+
+## Related resources
+
+- **[Identity Maturity Calculator](https://github.com/JohnJMasserini/Identity_Maturity_Calculator)**
+  — the companion Excel-based Identity Maturity Assessment Calculator
+  (2026), referenced in Appendix B ("Identity Maturity Assessment
+  Framework"). Free, maintained in its own repo separately from this
+  errata tracker.
