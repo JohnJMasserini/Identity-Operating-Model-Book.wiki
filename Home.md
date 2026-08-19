@@ -1,4 +1,5 @@
-# Building the Enterprise Identity Operating Model — Errata & Updates
+# Building the Enterprise Identity Operating Model
+## Errata & Updates
 
 Errata and post-publication updates for *Building the Enterprise Identity Operating Model: A Framework for Identity Governance, Architecture, and Risk* by John J. Masserini (Apress).
 
