@@ -26,12 +26,14 @@
 - [Ch. 16: Identity Management and Corporate Leadership](Chapter-16-Identity-Management-and-Corporate-Leadership)
 
 **Appendices**
-- [Appendix A](Appendix-A-Leading-Technology-Platforms)
-- [Appendix B](Appendix-B-Identity-Maturity-Assessment-Framework)
-- [Appendix C](Appendix-C-References-and-Additional-Resources)
+- [Appendix A - Leading Platforms](Appendix-A-Leading-Technology-Platforms)
+- [Appendix B - Maturity Assessment Framework](Appendix-B-Identity-Maturity-Assessment-Framework)
+- [Appendix C - References](Appendix-C-References-and-Additional-Resources)
 
-**Order Info**
-- 
+**Ordering Info**
+- [Order directly from Springer Publishing](https://link.springer.com/book/9798868826498)
+- [Order directly from Amazon](https://www.amazon.com/dp/B0GM66HW92)
+
 **Other**
 - [Post-Publication Updates](Post-Publication-Updates)
 
