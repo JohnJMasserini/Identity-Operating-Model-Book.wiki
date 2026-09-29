@@ -2,7 +2,7 @@
 _No errata reported._
 
 ## Updates:
-_No errata reported._
+_No updates reported._
 
 ---
 Back to [Wiki Home](https://github.com/JohnJMasserini/Identity-Operating-Model-Book/wiki) or [Post-Publication Updates](Post-Publication-Updates).
