@@ -5,32 +5,37 @@ Errata and post-publication updates for *Building the Enterprise Identity Operat
 
 Found an error? Open an [Errata Report issue](../../issues/new?template=errata_report.yml) in the main repo rather than editing this wiki directly — that keeps a public discussion thread and review trail before a correction gets added here.
 
-## Errata by chapter
+## Errata and Updates by chapter
+Counts are per chapter; a dash means none recorded.
 
-- [Front Matter](Front-Matter)
-- [Chapter 1: Why Write This Book](Chapter-01-Why-Write-This-Book)
-- [Chapter 2: The Evolution of Identity](Chapter-02-The-Evolution-of-Identity)
-- [Chapter 3: Identity Management Concepts](Chapter-03-Identity-Management-Concepts)
-- [Chapter 4: The Business Drivers of Identity Management](Chapter-04-The-Business-Drivers-of-Identity-Management)
-- [Chapter 5: Identity Management Risk Frameworks](Chapter-05-Identity-Management-Risk-Frameworks)
-- [Chapter 6: Regulations and Identity Management](Chapter-06-Regulations-and-Identity-Management)
-- [Chapter 7: The Strategic Value of Identity Management](Chapter-07-The-Strategic-Value-of-Identity-Management)
-- [Chapter 8: Building the Core](Chapter-08-Building-the-Core)
-- [Chapter 9: User Access Integrations](Chapter-09-User-Access-Integrations)
-- [Chapter 10: Implementation Considerations](Chapter-10-Implementation-Considerations)
-- [Chapter 11: Agentic Protocols](Chapter-11-Agentic-Protocols)
-- [Chapter 12: Emerging Standards](Chapter-12-Emerging-Standards)
-- [Chapter 13: Zero Trust Architecture](Chapter-13-Zero-Trust-Architecture)
-- [Chapter 14: Building an Identity Risk Management Program](Chapter-14-Building-an-Identity-Risk-Management-Program)
-- [Chapter 15: Operationalizing the Program](Chapter-15-Operationalizing-the-Program)
-- [Chapter 16: Identity Management and Corporate Leadership](Chapter-16-Identity-Management-and-Corporate-Leadership)
-- [Appendix A: Leading Technology Platforms](Appendix-A-Leading-Technology-Platforms)
-- [Appendix B: Identity Maturity Assessment Framework](Appendix-B-Identity-Maturity-Assessment-Framework)
-- [Appendix C: References and Additional Resources](Appendix-C-References-and-Additional-Resources)
+| Chapter | Errata | Updates |
+|---|---|---|
+| [Front Matter](Front-Matter) | – | – |
+| [Chapter 1: Why Write This Book](Chapter-01-Why-Write-This-Book) | – | – |
+| [Chapter 2: The Evolution of Identity](Chapter-02-The-Evolution-of-Identity) | – | – |
+| [Chapter 3: Identity Management Concepts](Chapter-03-Identity-Management-Concepts) | – | – |
+| [Chapter 4: The Business Drivers of Identity Management](Chapter-04-The-Business-Drivers-of-Identity-Management) | – | – |
+| [Chapter 5: Identity Management Risk Frameworks](Chapter-05-Identity-Management-Risk-Frameworks) | – | – |
+| [Chapter 6: Regulations and Identity Management](Chapter-06-Regulations-and-Identity-Management) | – | – |
+| [Chapter 7: The Strategic Value of Identity Management](Chapter-07-The-Strategic-Value-of-Identity-Management) | – | – |
+| [Chapter 8: Building the Core](Chapter-08-Building-the-Core) | – | – |
+| [Chapter 9: User Access Integrations](Chapter-09-User-Access-Integrations) | – | – |
+| [Chapter 10: Implementation Considerations](Chapter-10-Implementation-Considerations) | – | – |
+| [Chapter 11: Agentic Protocols](Chapter-11-Agentic-Protocols) | – | – |
+| [Chapter 12: Emerging Standards](Chapter-12-Emerging-Standards) | – | **1** |
+| [Chapter 13: Zero Trust Architecture](Chapter-13-Zero-Trust-Architecture) | – | – |
+| [Chapter 14: Building an Identity Risk Management Program](Chapter-14-Building-an-Identity-Risk-Management-Program) | – | – |
+| [Chapter 15: Operationalizing the Program](Chapter-15-Operationalizing-the-Program) | – | – |
+| [Chapter 16: Identity Management and Corporate Leadership](Chapter-16-Identity-Management-and-Corporate-Leadership) | – | – |
+| [Appendix A: Leading Technology Platforms](Appendix-A-Leading-Technology-Platforms) | – | – |
+| [Appendix B: Identity Maturity Assessment Framework](Appendix-B-Identity-Maturity-Assessment-Framework) | – | – |
+| [Appendix C: References and Additional Resources](Appendix-C-References-and-Additional-Resources) | – | – |
+
 
 ## Other pages
 
-- [Post-Publication Updates](Post-Publication-Updates) — substantive changes since publication (tool versions, vendor behavior, standards) that aren't errors in the text, just the field moving on.
+- [Post-Publication Updates](Post-Publication-Updates) — master index of every erratum and update, grouped by chapter. Updates are changes since publication (tool versions, vendor behavior, standards) that aren't errors in the text, just the field moving on.
+
 
 ## Related resources
 
