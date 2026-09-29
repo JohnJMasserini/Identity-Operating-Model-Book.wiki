@@ -3,7 +3,10 @@
 
 Errata and post-publication updates for *Building the Enterprise Identity Operating Model: A Framework for Identity Governance, Architecture, and Risk* by John J. Masserini (Apress).
 
-Found an error? Open an [Errata Report issue](../../issues/new?template=errata_report.yml) in the main repo rather than editing this wiki directly — that keeps a public discussion thread and review trail before a correction gets added here.
+Found an error or want to suggest an update? 
+
+* [Report an error](https://github.com/JohnJMasserini/Identity-Operating-Model-Book/issues/new?template=errata_report.yml) 
+* [Suggest an update](https://github.com/JohnJMasserini/Identity-Operating-Model-Book/issues/new?template=update_suggestion.yml) 
 
 ## Errata and Updates by chapter
 Counts are per chapter; a dash means none recorded.
