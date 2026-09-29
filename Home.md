@@ -9,7 +9,7 @@ Found an error? Open an [Errata Report issue](../../issues/new?template=errata_r
 Counts are per chapter; a dash means none recorded.
 
 | Chapter | Errata | Updates |
-|---|---|---|
+|:---|:---:|:---:|
 | [Front Matter](Front-Matter) | – | – |
 | [Chapter 1: Why Write This Book](Chapter-01-Why-Write-This-Book) | – | – |
 | [Chapter 2: The Evolution of Identity](Chapter-02-The-Evolution-of-Identity) | – | – |
