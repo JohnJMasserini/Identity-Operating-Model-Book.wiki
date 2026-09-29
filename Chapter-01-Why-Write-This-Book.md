@@ -1,7 +1,3 @@
-# Chapter 01: Why Write This Book: Errata & Updates
-
-**ERRATA** are corrections to errors in the published book. **UPDATES** are changes in the world since publication.
-
 ## Errata: 
 _No errata reported._
 
@@ -13,5 +9,3 @@ Back to [Wiki Home](https://github.com/JohnJMasserini/Identity-Operating-Model-B
 
 ---
 Found an error or a change that should be recorded? [Open an issue](https://github.com/JohnJMasserini/Identity-Operating-Model-Book/issues/new/choose). 
-
-
