@@ -2,10 +2,11 @@
 
 **ERRATA** are corrections to errors in the published book. **UPDATES** are changes in the world since publication.
 
-## Errata: Corrections to errors in the published book.
+
+## Errata:
 _No errata reported._
 
-## Updates: Changes in the world since publication.
+## Updates:
 - **UPDATE:** [The Sovrin Foundation has been dissolved](Ch12-UPDATE-Sovrin-Foundation-Dissolved), _August, 2026_
 
 ---
