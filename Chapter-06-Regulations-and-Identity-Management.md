@@ -1,1 +1,11 @@
-* No Updates
+## Errata: 
+_No errata reported._
+
+## Updates:
+_No errata reported._
+
+---
+Back to [Wiki Home](https://github.com/JohnJMasserini/Identity-Operating-Model-Book/wiki) or [Post-Publication Updates](Post-Publication-Updates).
+
+---
+Found an error or a change that should be recorded? [Open an issue](https://github.com/JohnJMasserini/Identity-Operating-Model-Book/issues/new/choose). 
