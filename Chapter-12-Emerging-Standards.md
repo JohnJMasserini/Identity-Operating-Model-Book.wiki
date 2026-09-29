@@ -6,7 +6,7 @@
 _No errata reported._
 
 ## Updates: Changes in the world since publication.
-- **UPDATE:** [The Sovrin Foundation has been dissolved](Ch12-UPDATE-Sovrin-Foundation-Dissolved)
+- **UPDATE:** [The Sovrin Foundation has been dissolved](Ch12-UPDATE-Sovrin-Foundation-Dissolved), _August, 2026_
 
 ---
 Back to [Wiki Home](https://github.com/JohnJMasserini/Identity-Operating-Model-Book/wiki) or [Post-Publication Updates](Post-Publication-Updates).
