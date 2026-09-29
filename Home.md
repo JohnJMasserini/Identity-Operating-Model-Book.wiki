@@ -32,9 +32,9 @@ Counts are per chapter; a dash means none recorded.
 | [Appendix C: References and Additional Resources](Appendix-C-References-and-Additional-Resources) | – | – |
 
 
-## Other pages
-
-- [Post-Publication Updates](Post-Publication-Updates) — master index of every erratum and update, grouped by chapter. Updates are changes since publication (tool versions, vendor behavior, standards) that aren't errors in the text, just the field moving on.
+## Ordering Information
+- [Order directly from APress/Springer Publishing](https://www.awin1.com/cread.php?awinmid=26429&awinaffid=3095107&campaign=author&ued=https%3A%2F%2Flink.springer.com%2Fbook%2F10.1007%2F979-8-8688-2649-8)
+- [Order directly from Amazon](https://www.amazon.com/dp/B0GM66HW92)
 
 
 ## Related resources
@@ -44,3 +44,9 @@ Counts are per chapter; a dash means none recorded.
   (2026), referenced in Appendix B ("Identity Maturity Assessment
   Framework"). Free, maintained in its own repo separately from this
   errata tracker.
+
+## Other pages
+
+- [Post-Publication Updates](Post-Publication-Updates) — master index of every erratum and update, grouped by chapter. Updates are changes since publication (tool versions, vendor behavior, standards) that aren't errors in the text, just the field moving on.
+
+
