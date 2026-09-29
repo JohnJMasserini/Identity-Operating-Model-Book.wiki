@@ -35,7 +35,7 @@
 - [Order directly from Amazon](https://www.amazon.com/dp/B0GM66HW92)
 
 **Other**
-- [Post-Publication Updates](Post-Publication-Updates)
+- [Post-Publication Updates & Errata](Post-Publication-Updates)
 
 **Resources**
 - [Identity Maturity Calculator](https://github.com/JohnJMasserini/Identity_Maturity_Calculator)
