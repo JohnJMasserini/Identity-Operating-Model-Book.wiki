@@ -9,4 +9,9 @@ _No errata reported._
 - **UPDATE:** [The Sovrin Foundation has been dissolved](Ch12-UPDATE-Sovrin-Foundation-Dissolved)
 
 ---
-Found an error or a change that should be recorded? [Open an issue](https://github.com/JohnJMasserini/Identity-Operating-Model-Book/issues/new/choose). Back to [Post-Publication Updates](Post-Publication-Updates).
+Back to [Wiki Home](https://github.com/JohnJMasserini/Identity-Operating-Model-Book/wiki) or [Post-Publication Updates](Post-Publication-Updates).
+
+---
+Found an error or a change that should be recorded? [Open an issue](https://github.com/JohnJMasserini/Identity-Operating-Model-Book/issues/new/choose). 
+
+
