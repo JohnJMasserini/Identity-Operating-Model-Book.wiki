@@ -1,7 +1,3 @@
-# Front Matter: Errata & Updates
-
-**ERRATA** are corrections to errors in the published book. **UPDATES** are changes in the world since publication.
-
 ## Errata: 
 _No errata reported._
 
